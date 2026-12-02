@@ -24,6 +24,9 @@ html{scroll-behavior:smooth}
 body{font-family:var(--font-sans);font-size:var(--fs-body);font-weight:400;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
 body.lock{overflow:hidden}
 
+/* Ровные (лайнинговые) цифры во всех шрифтах сайта */
+body,h1,h2,h3,.gold,.cd-num,.intro-name,.intro-title{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1,"kern" 1}
+
 /* Типографика */
 h1,h2{font-family:var(--font-display);font-weight:700;line-height:1.1}
 h3{font-family:var(--font-serif);font-weight:600;font-size:var(--fs-h3);line-height:1.15}
