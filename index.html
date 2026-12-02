@@ -1,158 +1,159 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-<title>VIP 2000 — юбилей Андрея</title>
-<meta charset="UTF-8">
-<meta name="type" value="app" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta property="og:title" content="VIP 2000 — юбилей Андрея, 35">
-<meta property="og:description" content="Приглашаю вас на мой юбилей в стиле двухтысячных: 13 февраля 2027, начало в 16:30.">
-<meta property="og:type" content="website">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@700;800&display=swap&subset=cyrillic" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+    <title>VIP 2000 — юбилей Андрея</title>
+    <meta charset="UTF-8">
+    <!-- PROTECTED: meta type -->
+    <meta name="type" value="app" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="VIP 2000 — юбилей Андрея, 35">
+    <meta property="og:description" content="Приглашаю вас на мой юбилей в стиле двухтысячных: 13 февраля 2027, начало в 16:30.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap&subset=cyrillic" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="lock">
+    <header class="hero" id="hero">
+        <svg class="chandelier" viewBox="0 0 400 260" fill="none" stroke="#d9a24a" stroke-width="2" aria-hidden="true">
+            <line x1="200" y1="0" x2="200" y2="70"/>
+            <path d="M60 130 Q200 60 340 130"/>
+            <path d="M100 170 Q200 110 300 170"/>
+            <line x1="60" y1="130" x2="60" y2="150"/>
+            <line x1="130" y1="100" x2="130" y2="130"/>
+            <line x1="200" y1="82" x2="200" y2="210"/>
+            <line x1="270" y1="100" x2="270" y2="130"/>
+            <line x1="340" y1="130" x2="340" y2="150"/>
+            <path d="M180 210 L200 240 L220 210 Z" fill="#d9a24a"/>
+            <g fill="#ffe3a0" stroke="none">
+                <circle class="bulb" cx="60" cy="158" r="6"/>
+                <circle class="bulb" cx="130" cy="138" r="6"/>
+                <circle class="bulb" cx="200" cy="72" r="5"/>
+                <circle class="bulb" cx="270" cy="138" r="6"/>
+                <circle class="bulb" cx="340" cy="158" r="6"/>
+                <circle class="bulb" cx="100" cy="178" r="5"/>
+                <circle class="bulb" cx="300" cy="178" r="5"/>
+            </g>
+        </svg>
+        <canvas id="sparks"></canvas>
 
-<header class="hero" id="hero">
-  <canvas id="sparks"></canvas>
-  <svg class="chandelier" viewBox="0 0 400 260" fill="none" stroke="#e3b15a" stroke-width="1.6" aria-hidden="true">
-    <line x1="200" y1="0" x2="200" y2="60"/>
-    <circle cx="200" cy="66" r="7" fill="#e3b15a"/>
-    <path d="M200 73 Q200 110 200 130"/>
-    <path d="M200 90 Q110 90 60 150"/><path d="M200 90 Q290 90 340 150"/>
-    <path d="M200 110 Q140 115 110 175"/><path d="M200 110 Q260 115 290 175"/>
-    <path d="M60 150 Q70 168 90 170 M340 150 Q330 168 310 170"/>
-    <path d="M110 175 Q130 195 150 190 M290 175 Q270 195 250 190"/>
-    <path d="M170 130 L200 215 L230 130 Z" fill="rgba(227,177,90,.15)"/>
-    <g fill="#ffe3a0" stroke="none">
-      <circle class="bulb" cx="60" cy="146" r="4"/><circle class="bulb" cx="340" cy="146" r="4"/>
-      <circle class="bulb" cx="110" cy="171" r="4"/><circle class="bulb" cx="290" cy="171" r="4"/>
-      <circle class="bulb" cx="90" cy="168" r="3"/><circle class="bulb" cx="310" cy="168" r="3"/>
-      <circle class="bulb" cx="150" cy="188" r="3.5"/><circle class="bulb" cx="250" cy="188" r="3.5"/>
-      <circle class="bulb" cx="200" cy="218" r="4"/>
-    </g>
-    <g stroke-width="1"><line x1="90" y1="172" x2="90" y2="200"/><line x1="310" y1="172" x2="310" y2="200"/><line x1="130" y1="193" x2="130" y2="225"/><line x1="270" y1="193" x2="270" y2="225"/></g>
-    <g fill="#ffe3a0" stroke="none"><circle cx="90" cy="203" r="3"/><circle cx="310" cy="203" r="3"/><circle cx="130" cy="228" r="3"/><circle cx="270" cy="228" r="3"/></g>
-  </svg>
-
-  <div class="hero-content">
-    <p class="occasion gold">Юбилей Андрея · 35 лет</p>
-    <h1 class="vip gold" id="vip" aria-label="VIP 2000"></h1>
-    <p class="sub show-late">Вход только для своих</p>
-    <p class="date show-late">13/02/2027 &nbsp;·&nbsp; начало в 16:30 &nbsp;·&nbsp; SOHO ROOMS</p>
-    <div class="show-late" style="margin-top:36px"><a href="#rsvp" class="btn">Подтвердить присутствие <i class="fa-solid fa-arrow-down"></i></a></div>
-  </div>
-
-  <div class="curtain l"></div>
-  <div class="curtain r"></div>
-  <div class="intro" id="intro">
-    <span class="t1">Юбилей</span>
-    <span class="t2 gold">Андрей 35</span>
-  </div>
-  <i class="fa-solid fa-chevron-down scroll-hint"></i>
-</header>
-
-<section class="velvet center">
-  <div class="container">
-    <div class="narrow reveal frame">
-      <span class="eyebrow">Приглашение</span>
-      <h2 class="gold">Дорогие друзья!</h2>
-      <p class="lead">Приглашаю Вас на мой юбилей в стиле двухтысячных.<br>На один вечер вернёмся в эпоху миллениума любимых музыкальных хитов, ярких нарядов и блеска!</p>
-      <div class="countdown" aria-label="Время до праздника">
-        <div><div class="cd-num gold" id="cd-d">0</div><div class="cd-label">дней</div></div>
-        <div><div class="cd-num gold" id="cd-h">0</div><div class="cd-label">часов</div></div>
-        <div><div class="cd-num gold" id="cd-m">0</div><div class="cd-label">минут</div></div>
-        <div><div class="cd-num gold" id="cd-s">0</div><div class="cd-label">секунд</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="alt center">
-  <div class="container">
-    <div class="reveal">
-      <span class="eyebrow">Детали</span>
-      <h2 class="gold">Важно знать</h2>
-    </div>
-    <div class="cards">
-      <div class="card reveal">
-        <i class="fa-solid fa-location-dot"></i>
-        <h3>Встречаемся в SOHO ROOMS</h3>
-        <p>Москва, Саввинская набережная, 12, стр. 8.</p>
-        <a href="https://yandex.ru/maps/?text=SOHO%20ROOMS%20Москва%20Саввинская%20набережная%2012%20стр%208" target="_blank" rel="noopener">Открыть на карте</a>
-      </div>
-      <div class="card reveal">
-        <i class="fa-solid fa-shirt"></i>
-        <h3>Дресс-код: всё лучшее сразу!</h3>
-        <p>Надевайте самое нарядное, самое роскошное — всё, в чём вам захочется блистать!</p>
-      </div>
-      <div class="card reveal">
-        <i class="fa-solid fa-phone"></i>
-        <h3>Контакт организатора</h3>
-        <p>Сусанна</p>
-        <a href="tel:+79032159534">+7 903 215-95-34</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="velvet center" id="rsvp">
-  <div class="container">
-    <div class="narrow reveal">
-      <span class="eyebrow">Обратная связь</span>
-      <h2 class="gold">Вы будете с нами?</h2>
-      <p class="lead">Пожалуйста, подтвердите своё присутствие.</p>
-      <form id="rsvp-form" novalidate>
-        <div class="field" id="f-name">
-          <label for="name">Ваше имя и фамилия</label>
-          <input type="text" id="name" name="name" autocomplete="name" placeholder="Иван Иванов">
-          <div class="error">Укажите имя</div>
+        <div class="intro" id="intro">
+            <span class="eyebrow">Юбилей</span>
+            <div class="intro-name gold">Андрей 35</div>
         </div>
-        <div class="field" id="f-contact">
-          <label for="contact">Телефон или Telegram</label>
-          <input type="text" id="contact" name="contact" autocomplete="tel" placeholder="+7 900 000-00-00">
-          <div class="error">Укажите, как с вами связаться</div>
-        </div>
-        <div class="field">
-          <span class="label">Сможете ли прийти?</span>
-          <div class="choices">
-            <label class="choice"><input type="radio" name="attend" value="Да, буду" checked><span>Да, с радостью</span></label>
-            <label class="choice"><input type="radio" name="attend" value="Не смогу"><span>К сожалению, нет</span></label>
-          </div>
-        </div>
-        <div class="field" id="f-guests">
-          <label for="guests">Количество гостей (включая вас)</label>
-          <input type="number" id="guests" name="guests" min="1" max="10" value="1">
-          <div class="error">Укажите число от 1 до 10</div>
-        </div>
-        <div class="field">
-          <label for="message">Пожелания или комментарий</label>
-          <textarea id="message" name="message" placeholder="Аллергии, пожелания к меню, тёплые слова"></textarea>
-        </div>
-        <button type="submit" class="btn" id="submit-btn" style="justify-content:center">Отправить ответ <i class="fa-solid fa-paper-plane"></i></button>
-        <div class="status" id="status" role="status" aria-live="polite">
-          <i class="fa-solid fa-circle-check" id="status-icon"></i>
-          <span id="status-text"></span>
-        </div>
-      </form>
-    </div>
-  </div>
-</section>
 
-<footer>
-  <div class="container">
-    <div class="names gold">До встречи на VIP 2000</div>
-    <p>13/02/2027 &nbsp;·&nbsp; начало в 16:30 &nbsp;·&nbsp; SOHO ROOMS</p>
-  </div>
-</footer>
+        <div class="hero-content container">
+            <span class="eyebrow">Юбилей Андрея · 35 лет</span>
+            <h1 class="vip" id="vip" aria-label="VIP 2000"></h1>
+            <p class="tagline">Вход только для своих</p>
+            <p class="date">13/02/2027 &nbsp;·&nbsp; начало в 16:30</p>
+            <div class="countdown" aria-label="Время до праздника">
+                <div><div class="cd-num" id="cd-d">0</div><div class="cd-label">дней</div></div>
+                <div><div class="cd-num" id="cd-h">0</div><div class="cd-label">часов</div></div>
+                <div><div class="cd-num" id="cd-m">0</div><div class="cd-label">минут</div></div>
+                <div><div class="cd-num" id="cd-s">0</div><div class="cd-label">секунд</div></div>
+            </div>
+            <a href="#rsvp" class="btn">Подтвердить присутствие <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+        <div class="scroll-hint"><i class="fa-solid fa-chevron-down"></i></div>
 
-<!-- МУЗЫКА: положите файл music.mp3 рядом с index.html или поменяйте имя ниже -->
-<audio id="bgm" loop preload="none" src="peremen.mp3"></audio>
-<button class="music" id="music" type="button" aria-label="Музыка"><i class="fa-solid fa-music"></i></button>
+        <div class="curtain l"><div class="fringe"></div></div>
+        <div class="curtain r"><div class="fringe"></div></div>
+    </header>
 
-<script src="js/main.js"></script>
+    <section class="velvet center">
+        <div class="container reveal">
+            <div class="narrow">
+                <span class="eyebrow">Приглашение</span>
+                <h2 class="gold">Дорогие друзья!</h2>
+                <p class="lead">Приглашаю Вас на мой юбилей в стиле двухтысячных.<br>На один вечер вернёмся в эпоху миллениума любимых музыкальных хитов, ярких нарядов и блеска!</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="alt center">
+        <div class="container reveal">
+            <span class="eyebrow">Детали</span>
+            <h2 class="gold">Важно знать</h2>
+            <div class="cards">
+                <div class="card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h3>Встречаемся в SOHO ROOMS</h3>
+                    <p>Москва, Саввинская набережная, 12, стр. 8.</p>
+                    <a href="https://yandex.ru/maps/?text=SOHO%20ROOMS%20Москва%20Саввинская%20набережная%2012%20стр%208" target="_blank" rel="noopener">Открыть на карте</a>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-shirt"></i>
+                    <h3>Дресс-код: всё лучшее сразу!</h3>
+                    <p>Надевайте самое нарядное, самое роскошное — всё, в чём вам захочется блистать!</p>
+                </div>
+                <div class="card">
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>Контакт организатора</h3>
+                    <p>Сусанна</p>
+                    <a href="tel:+79032159534">+7 903 215-95-34</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="velvet center" id="rsvp">
+        <div class="container reveal">
+            <div class="narrow">
+                <span class="eyebrow">Обратная связь</span>
+                <h2 class="gold">Вы будете с нами?</h2>
+                <p class="lead">Пожалуйста, подтвердите своё присутствие.</p>
+
+                <form id="rsvp-form" novalidate>
+                    <div class="field" id="f-name">
+                        <label for="name">Ваше имя и фамилия</label>
+                        <input type="text" id="name" name="name" autocomplete="name" placeholder="Иван Иванов">
+                        <div class="error">Укажите имя</div>
+                    </div>
+                    <div class="field" id="f-contact">
+                        <label for="contact">Телефон или Telegram</label>
+                        <input type="text" id="contact" name="contact" autocomplete="tel" placeholder="+7 900 000-00-00">
+                        <div class="error">Укажите, как с вами связаться</div>
+                    </div>
+                    <div class="field">
+                        <span class="label">Сможете ли прийти?</span>
+                        <div class="choices">
+                            <label class="choice"><input type="radio" name="attend" value="Да, буду" checked><span>Да, с радостью</span></label>
+                            <label class="choice"><input type="radio" name="attend" value="Не смогу"><span>К сожалению, нет</span></label>
+                        </div>
+                    </div>
+                    <div class="field" id="f-guests">
+                        <label for="guests">Количество гостей (включая вас)</label>
+                        <input type="number" id="guests" name="guests" min="1" max="10" value="1">
+                        <div class="error">Укажите число от 1 до 10</div>
+                    </div>
+                    <div class="field">
+                        <label for="message">Пожелания или комментарий</label>
+                        <textarea id="message" name="message" placeholder="Аллергии, пожелания к меню, тёплые слова"></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="submit-btn">Отправить ответ <i class="fa-solid fa-paper-plane"></i></button>
+                    <div class="status" id="status" role="status" aria-live="polite">
+                        <i class="fa-solid fa-circle-check" id="status-icon"></i>
+                        <span id="status-text"></span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="names gold">До встречи на VIP 2000</div>
+            <p>13/02/2027 &nbsp;·&nbsp; начало в 16:30</p>
+        </div>
+    </footer>
+
+    <!-- Положите файл music.mp3 рядом с index.html -->
+    <audio id="bgm" src="peremen.mp3" loop preload="none"></audio>
+    <button class="music" id="music" aria-label="Музыка"><i class="fa-solid fa-volume-xmark"></i></button>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
