@@ -99,7 +99,7 @@
 
 /* ===== Форма: отправка на почту ===== */
 (function () {
-  var EMAIL = 'savpyzhov@mail.ru';
+  var EMAIL = 'invantionandrey@gmail.com';
 
   var form = document.getElementById('rsvp-form');
   var status = document.getElementById('status');

@@ -101,7 +101,7 @@ section { padding: 112px 0; }
   top: 0;
   left: 50%;
   transform: translateX(-50%);
-  width: min(460px, 70vw);
+  width: min(360px, 70vw);
   opacity: 0.9;
   z-index: 2;
   pointer-events: none;
